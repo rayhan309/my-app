@@ -27,9 +27,19 @@ export default function Services(): JSX.Element {
         </div>
 
         <Stack
-          direction={{ xs: "column", sm: "row" }}
-          spacing={2}
-          sx={{ mt: 10, alignItems: "center" }}
+          direction="row"
+          useFlexGap
+          sx={{
+            mt: 10,
+            gap: { xs: 1.25, sm: 2 },
+            alignItems: "center",
+            justifyContent: { xs: "center", sm: "flex-start" },
+            "& .MuiButton-root": {
+              whiteSpace: "nowrap",
+              flex: { xs: "1 1 0", sm: "0 0 auto" },
+              maxWidth: { xs: 200, sm: "none" },
+            },
+          }}
         >
           <Button
             variant="contained"

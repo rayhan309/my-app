@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     "React Developer",
     "Node.js Expert",
     "Portfolio",
-    "FlexShip IT",
+    "Backend Engineer",
     "Software Architecture",
   ],
   authors: [{ name: "Abu Rayhan", url: "https://aburayhan.com" }],
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     url: "https://aburayhan.com",
     title: "Abu Rayhan | Senior Full-stack Engineer",
     description:
-      "Crafting exceptional digital solutions with precision and passion. Senior Full-stack Engineer at FlexShip IT.",
+      "Crafting exceptional digital solutions with precision and passion. Senior Full-stack Engineer building fast, reliable web products.",
     siteName: "Abu Rayhan Portfolio",
     images: [
       {

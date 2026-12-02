@@ -19,8 +19,8 @@ export type ContactMailFields = {
 /** Public portfolio (live site) */
 export const PORTFOLIO_URL = "https://rayhanwebdev.vercel.app/";
 
-/** Company */
-export const FLEXSHIP_URL = "https://flexshipit.com";
+/** GitHub profile */
+export const GITHUB_URL = "https://github.com/rayhan309";
 
 const brand = {
   primary: "#3b82f6",
@@ -105,8 +105,7 @@ function layout(inner: string, preheader: string): string {
                 Abu <span style="color:${brand.primary};">Rayhan</span>
               </span>
               <div style="font-size:12px;color:${brand.muted};margin-top:8px;line-height:1.5;">
-                Senior Full-stack Engineer ·
-                <a href="${FLEXSHIP_URL}" target="_blank" rel="noopener noreferrer" style="color:${brand.primary};text-decoration:none;font-weight:600;">FlexShip IT</a>
+                Senior Full-stack Engineer · Dhaka, Bangladesh
               </div>
             </td>
           </tr>
@@ -123,7 +122,7 @@ function layout(inner: string, preheader: string): string {
                           <a href="${PORTFOLIO_URL}" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:10px 16px;border-radius:8px;background:linear-gradient(135deg,${brand.primary},${brand.primaryDeep});color:#ffffff;font-size:12px;font-weight:800;text-decoration:none;${FONT_BODY};">View portfolio</a>
                         </td>
                         <td style="padding:0 6px 8px 6px;">
-                          <a href="${FLEXSHIP_URL}" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:10px 16px;border-radius:8px;border:1px solid ${brand.border};background-color:${brand.bgCard};color:${brand.white};font-size:12px;font-weight:700;text-decoration:none;${FONT_BODY};">FlexShip IT</a>
+                          <a href="${GITHUB_URL}" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:10px 16px;border-radius:8px;border:1px solid ${brand.border};background-color:${brand.bgCard};color:${brand.white};font-size:12px;font-weight:700;text-decoration:none;${FONT_BODY};">GitHub</a>
                         </td>
                       </tr>
                     </table>
@@ -203,9 +202,9 @@ export function userConfirmationHtml(data: ContactMailFields): string {
                 "my-portfolio-type.vercel.app"
               )}
               ${linkPill(
-                FLEXSHIP_URL,
-                "FlexShip IT — digital studio",
-                "flexshipit.com"
+                GITHUB_URL,
+                "Open-source work on GitHub",
+                "github.com/rayhan309"
               )}
               <p style="margin:22px 0 0 0;font-size:12px;color:${brand.muted};line-height:1.65;border-top:1px solid ${brand.border};padding-top:18px;">
                 If you did not submit this form, you can ignore this message.
@@ -229,7 +228,7 @@ export function adminNotificationText(data: ContactMailFields): string {
     "",
     "---",
     `Portfolio: ${PORTFOLIO_URL}`,
-    `FlexShip IT: ${FLEXSHIP_URL}`,
+    `GitHub: ${GITHUB_URL}`,
   ].join("\n");
 }
 
@@ -243,10 +242,10 @@ export function userConfirmationText(data: ContactMailFields): string {
     "Explore my work:",
     PORTFOLIO_URL,
     "",
-    "Company / studio:",
-    FLEXSHIP_URL,
+    "Code on GitHub:",
+    GITHUB_URL,
     "",
     "— Abu Rayhan",
-    "Senior Full-stack Engineer, FlexShip IT",
+    "Senior Full-stack Engineer",
   ].join("\n");
 }

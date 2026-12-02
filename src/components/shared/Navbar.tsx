@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState, useEffect, JSX } from "react";
-import { Menu, X } from "lucide-react";
+import { Download, Menu, X } from "lucide-react";
 import Link from "next/link";
 import Container from "@/components/shared/Container";
 import AppBar from "@mui/material/AppBar";
@@ -128,6 +128,17 @@ export default function Navbar(): JSX.Element {
               ))}
 
               <Button
+                variant="outlined"
+                href="/Abu_Rayhan_CV.pdf"
+                download="Abu_Rayhan_CV.pdf"
+                component="a"
+                startIcon={<Download size={15} />}
+                sx={{ ml: 1 }}
+              >
+                Download CV
+              </Button>
+
+              <Button
                 variant="contained"
                 color="primary"
                 href="/booking-meeting"
@@ -193,11 +204,21 @@ export default function Navbar(): JSX.Element {
             </ListItemButton>
           ))}
         </List>
-        <Box sx={{ p: 2.5 }}>
+        <Stack spacing={1.25} sx={{ p: 2.5 }}>
+          <Button
+            fullWidth
+            variant="outlined"
+            href="/Abu_Rayhan_CV.pdf"
+            download="Abu_Rayhan_CV.pdf"
+            component="a"
+            startIcon={<Download size={16} />}
+          >
+            Download CV
+          </Button>
           <Button fullWidth variant="contained" href="/booking-meeting" component="a">
             Book a call
           </Button>
-        </Box>
+        </Stack>
       </Drawer>
     </>
   );

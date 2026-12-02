@@ -1,6 +1,6 @@
 import {
   escapeHtml,
-  FLEXSHIP_URL,
+  GITHUB_URL,
   PORTFOLIO_URL,
 } from "@/lib/mail/contact-templates";
 import {
@@ -137,7 +137,7 @@ function letterShell(inner: string, preheader: string): string {
           <tr>
             <td style="background-color:${brand.paper};padding:36px 32px 28px 32px;border:1px solid ${brand.rule};border-top:none;">
               <p style="margin:0 0 6px 0;font-size:10px;letter-spacing:0.28em;text-transform:uppercase;color:${brand.gold};${FONT};">Abu Rayhan</p>
-              <p style="margin:0 0 28px 0;font-size:11px;letter-spacing:0.08em;color:${brand.muted};${FONT};">Senior Full-stack Engineer · FlexShip IT</p>
+              <p style="margin:0 0 28px 0;font-size:11px;letter-spacing:0.08em;color:${brand.muted};${FONT};">Senior Full-stack Engineer</p>
               ${inner}
             </td>
           </tr>
@@ -146,7 +146,7 @@ function letterShell(inner: string, preheader: string): string {
               <p style="margin:0 0 10px 0;">
                 <a href="${PORTFOLIO_URL}" style="color:${brand.gold};font-size:12px;text-decoration:none;letter-spacing:0.04em;${FONT};">Portfolio</a>
                 <span style="color:${brand.rule};padding:0 10px;">·</span>
-                <a href="${FLEXSHIP_URL}" style="color:${brand.muted};font-size:12px;text-decoration:none;${FONT};">FlexShip IT</a>
+                <a href="${GITHUB_URL}" style="color:${brand.muted};font-size:12px;text-decoration:none;${FONT};">GitHub</a>
               </p>
               <p style="margin:0;font-size:11px;line-height:1.7;color:${brand.muted};${FONT};">
                 Dhaka · ${escapeHtml(BOOKING_LIST_CALENDAR_TZ)}

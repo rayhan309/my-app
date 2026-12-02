@@ -2,7 +2,6 @@
 
 import { motion } from "framer-motion";
 import { Code2, Lightbulb, Rocket, ShieldCheck } from "lucide-react";
-import Link from "next/link";
 
 const principles = [
   {
@@ -51,15 +50,7 @@ export default function About() {
                 drawn to work that has to hold up in production—not just in a demo.
               </p>
               <p>
-                At{" "}
-                <Link
-                  href="https://flexshipit.com"
-                  target="_blank"
-                  className="text-foreground underline decoration-primary/40 underline-offset-4 hover:decoration-primary"
-                >
-                  FlexShip IT
-                </Link>
-                , I lead technical work across backend systems and the interfaces people actually use. Great software starts with the human on the other side of the screen.
+                I have led development teams and shipped production platforms end to end—from backend systems and payment flows to the interfaces people actually use. Great software starts with the human on the other side of the screen.
               </p>
             </div>
             <div className="grid grid-cols-2 gap-8 border-t border-border pt-8">

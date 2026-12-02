@@ -416,9 +416,9 @@ export const AllprojectsDitails = [
     githubLink: "https://github.com/rayhan309",
 
     details: {
-      client: "FlexShip IT (Internal)",
-      duration: "Ongoing / Evolution",
-      role: "Founder & Lead Architect",
+      client: "FlexShip IT",
+      duration: "2026",
+      role: "Lead Full-stack Developer",
       category: "Agency / Enterprise Platform",
     },
 
@@ -443,7 +443,7 @@ export const AllprojectsDitails = [
       "/fashion-museum-mobile.png",
     ],
 
-    overview: "As the founder of FlexShip IT, I designed this platform to reflect our commitment to performance and precision. The core challenge was building a modular system that can grow with the agency. I utilized a combination of React for flexibility and Node/Mongo for robust data handling, ensuring every micro-interaction feels professional and aligns with our brand identity."
+    overview: "I led the build of FlexShip IT's agency platform, designed to reflect the company's focus on performance and precision. The core challenge was building a modular system that could grow with the agency. I combined React for flexibility with Node and MongoDB for robust data handling, so every micro-interaction feels professional and aligns with the brand identity."
   },
   {
     id: "1",

@@ -2,9 +2,8 @@
 
 import React from "react";
 import Image from "next/image";
-import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Download } from "lucide-react";
 import { FaFacebook, FaGithub, FaLinkedin, FaTwitter } from "react-icons/fa";
 import Box from "@mui/material/Box";
 import Button from "@mui/material/Button";
@@ -83,21 +82,32 @@ export default function Hero() {
                   color="text.secondary"
                   sx={{ maxWidth: 520, fontSize: { xs: "1.05rem", md: "1.15rem" }, lineHeight: 1.8 }}
                 >
-                  I&apos;m Abu Rayhan. I architect high-performance web applications
-                  at{" "}
-                  <Link
-                    href="https://flexshipit.com"
-                    target="_blank"
-                    className="text-foreground underline decoration-primary/50 underline-offset-4 hover:decoration-primary"
-                  >
-                    FlexShip IT
-                  </Link>
-                  —where product taste and engineering rigor meet.
+                  I&apos;m Abu Rayhan. I design and build high-performance web
+                  applications end to end—backend services, payments, and polished
+                  interfaces—where product taste and engineering rigor meet.
                 </Typography>
               </motion.div>
 
               <motion.div variants={fadeUp} custom={0.28}>
-                <Stack direction="row" spacing={1.5} sx={{ flexWrap: "wrap", gap: 1.5 }}>
+                <Stack
+                  direction="row"
+                  useFlexGap
+                  sx={{
+                    gap: { xs: 1, sm: 1.5 },
+                    flexWrap: "nowrap",
+                    "& .MuiButton-root": {
+                      whiteSpace: "nowrap",
+                      flex: { xs: "1 1 auto", sm: "0 0 auto" },
+                      px: { xs: 1.25, sm: 2.75 },
+                      fontSize: { xs: "0.8rem", sm: "0.95rem" },
+                      minWidth: 0,
+                    },
+                    "& .MuiButton-endIcon, & .MuiButton-startIcon": {
+                      ml: { xs: 0.5, sm: 1 },
+                    },
+                    "& .MuiButton-startIcon": { mr: { xs: 0.5, sm: 1 }, ml: 0 },
+                  }}
+                >
                   <Button
                     variant="contained"
                     size="large"
@@ -106,10 +116,35 @@ export default function Hero() {
                     component="a"
                     endIcon={<ArrowUpRight size={16} />}
                   >
-                    Start a project
+                    <Box component="span" sx={{ display: { xs: "none", sm: "inline" } }}>
+                      Start a project
+                    </Box>
+                    <Box component="span" sx={{ display: { xs: "inline", sm: "none" } }}>
+                      Hire me
+                    </Box>
                   </Button>
                   <Button variant="outlined" size="large" href="/projects" component="a">
-                    Selected work
+                    <Box component="span" sx={{ display: { xs: "none", sm: "inline" } }}>
+                      Selected work
+                    </Box>
+                    <Box component="span" sx={{ display: { xs: "inline", sm: "none" } }}>
+                      My work
+                    </Box>
+                  </Button>
+                  <Button
+                    variant="outlined"
+                    size="large"
+                    href="/Abu_Rayhan_CV.pdf"
+                    download="Abu_Rayhan_CV.pdf"
+                    component="a"
+                    startIcon={<Download size={16} />}
+                  >
+                    <Box component="span" sx={{ display: { xs: "none", sm: "inline" } }}>
+                      Download CV
+                    </Box>
+                    <Box component="span" sx={{ display: { xs: "inline", sm: "none" } }}>
+                      CV
+                    </Box>
                   </Button>
                 </Stack>
               </motion.div>
@@ -117,8 +152,8 @@ export default function Hero() {
               <motion.div variants={fadeUp} custom={0.38}>
                 <Stack
                   direction="row"
-                  spacing={2.5}
-                  sx={{ pt: 1, color: "text.secondary", flexWrap: "wrap" }}
+                  useFlexGap
+                  sx={{ pt: 1, color: "text.secondary", flexWrap: "wrap", columnGap: 2.5, rowGap: 1 }}
                 >
                   {socialLinks.map((social) => (
                     <Typography
